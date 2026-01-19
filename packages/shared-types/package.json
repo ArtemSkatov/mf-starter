@@ -1,0 +1,16 @@
+{
+  "name": "@demo/shared-types",
+  "version": "1.0.0",
+  "private": true,
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.8",
+    "typescript": "^5.9.3"
+  }
+}
